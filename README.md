@@ -4,7 +4,7 @@ Este é um aplicativo desktop moderno para gestão de clientes, produtos, pedido
 
 ---
 
-## 🚀 Funcionalidades Principais
+## Funcionalidades Principais
 
 *   **Gestão de Clientes (CRUD)**: Cadastro, edição, visualização e exclusão de clientes.
 *   **Gestão de Produtos (CRUD)**: Cadastro, controle de preços, estoque e exclusão de itens.
@@ -21,7 +21,7 @@ Este é um aplicativo desktop moderno para gestão de clientes, produtos, pedido
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 *   **Linguagem**: Python 3.x
 *   **Interface Gráfica**: [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) (Interface moderna baseada no Tkinter)
@@ -30,7 +30,7 @@ Este é um aplicativo desktop moderno para gestão de clientes, produtos, pedido
 
 ---
 
-## 📦 Instalação e Configuração
+## Instalação e Configuração
 
 Para executar o projeto em sua máquina local, certifique-se de ter o Python 3 instalado e siga os passos abaixo:
 
@@ -58,7 +58,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🖥️ Como Executar a Aplicação
+## Como Executar a Aplicação
 
 Para iniciar o sistema de gestão, basta executar o script principal com o ambiente virtual ativo:
 ```bash
@@ -77,7 +77,7 @@ python -m unittest tests/test_models.py
 
 ---
 
-## 📁 Estrutura de Diretórios do Projeto
+## Estrutura de Diretórios do Projeto
 
 ```text
 ├── database/            # Arquivos do banco de dados e conexões
