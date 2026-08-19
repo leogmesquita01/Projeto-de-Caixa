@@ -1,5 +1,7 @@
-import customtkinter as ctk
 from pathlib import Path
+
+import customtkinter as ctk
+
 from database.conexao import iniciar_banco
 from gui.janela_principal import JanelaPrincipal
 

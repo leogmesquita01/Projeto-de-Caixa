@@ -1,11 +1,17 @@
 import customtkinter as ctk
+
 from gui.tela_clientes import TelaClientes
-from gui.tela_produtos import TelaProdutos
 from gui.tela_pedidos import TelaPedidos
+from gui.tela_produtos import TelaProdutos
 from gui.tela_relatorios import TelaRelatorios
 from gui.tema import (
-    COR_FUNDO, COR_SIDEBAR, COR_PRIMARIA, COR_PRIMARIA_HOVER,
-    COR_TEXTO, FONTE_FAMILIA, TAMANHO_BOTAO
+    COR_FUNDO,
+    COR_PRIMARIA,
+    COR_PRIMARIA_HOVER,
+    COR_SIDEBAR,
+    COR_TEXTO,
+    FONTE_FAMILIA,
+    TAMANHO_BOTAO,
 )
 
 ctk.set_appearance_mode("dark")

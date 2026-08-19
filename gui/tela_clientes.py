@@ -1,10 +1,27 @@
-from tkinter import ttk, messagebox
+from tkinter import messagebox, ttk
+
 import customtkinter as ctk
-from models.cliente import inserir_cliente, listar_clientes, atualizar_cliente, deletar_cliente
+
 from gui.tema import (
-    COR_FUNDO, COR_SUPERFICIE, COR_PRIMARIA, COR_PRIMARIA_HOVER,
-    COR_TEXTO, COR_TEXTO_SECUNDARIO, COR_BORDA, COR_ERRO, COR_ERRO_HOVER,
-    FONTE_FAMILIA, TAMANHO_TITULO, TAMANHO_TEXTO, TAMANHO_BOTAO
+    COR_BORDA,
+    COR_ERRO,
+    COR_ERRO_HOVER,
+    COR_FUNDO,
+    COR_PRIMARIA,
+    COR_PRIMARIA_HOVER,
+    COR_SUPERFICIE,
+    COR_TEXTO,
+    COR_TEXTO_SECUNDARIO,
+    FONTE_FAMILIA,
+    TAMANHO_BOTAO,
+    TAMANHO_TEXTO,
+    TAMANHO_TITULO,
+)
+from models.cliente import (
+    atualizar_cliente,
+    deletar_cliente,
+    inserir_cliente,
+    listar_clientes,
 )
 
 
@@ -149,7 +166,7 @@ class TelaClientes(ctk.CTkFrame):
             inserir_cliente(nome, telefone, email, endereco)
             self.limpar_formulario()
             self.carregar_clientes()
-        except Exception as e:
+        except Exception as e: # noqa: BLE001
             messagebox.showerror("Erro ao salvar", str(e))
 
     def editar_cliente(self):
@@ -170,7 +187,7 @@ class TelaClientes(ctk.CTkFrame):
             atualizar_cliente(self.id_selecionado, nome, telefone, email, endereco)
             self.limpar_formulario()
             self.carregar_clientes()
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             messagebox.showerror("Erro ao atualizar", str(e))
 
     def excluir_cliente(self):
@@ -186,7 +203,7 @@ class TelaClientes(ctk.CTkFrame):
             deletar_cliente(self.id_selecionado)
             self.limpar_formulario()
             self.carregar_clientes()
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             messagebox.showerror("Erro ao excluir", str(e))
 
     def limpar_formulario(self):

@@ -1,10 +1,33 @@
 import unittest
 from pathlib import Path
-import database.conexao as conexao
+
+from database import conexao
 from database.conexao import iniciar_banco
-from models.cliente import inserir_cliente, listar_clientes, buscar_cliente_por_id, atualizar_cliente, deletar_cliente
-from models.produto import inserir_produto, listar_produtos, buscar_produto_por_id, atualizar_produto,diminuir_estoque, deletar_produto
-from models.pedido import criar_pedido, adicionar_item_pedido, listar_itens_pedido, calcular_total_pedido, listar_pedidos, atualizar_status_pedido, deletar_pedido
+from models.cliente import (
+    atualizar_cliente,
+    buscar_cliente_por_id,
+    deletar_cliente,
+    inserir_cliente,
+    listar_clientes,
+)
+from models.pedido import (
+    adicionar_item_pedido,
+    atualizar_status_pedido,
+    calcular_total_pedido,
+    criar_pedido,
+    deletar_pedido,
+    listar_itens_pedido,
+    listar_pedidos,
+)
+from models.produto import (
+    atualizar_produto,
+    buscar_produto_por_id,
+    deletar_produto,
+    diminuir_estoque,
+    inserir_produto,
+    listar_produtos,
+)
+
 
 class TestModels(unittest.TestCase):
     def setUp(self):
